@@ -96,15 +96,9 @@ The application is deployed and currently used in the family business. I indepen
 
 <p align="left">
   <a href="https://www.linkedin.com/in/priyanshi-thakur-3627b3377">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/priyanshithakur-tech">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
----
-
-<p align="center">
-  <i>Learning consistently. Building practically. Improving continuously.</i>
 </p>
