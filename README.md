@@ -11,13 +11,45 @@ I'm a CSE student interested in software development, problem-solving and buildi
 
 I enjoy learning how technologies work and applying that knowledge to projects that solve real problems. I'm currently strengthening my programming fundamentals and exploring different areas of computer science.
 
-## 🚀 Featured Project
 
-### Paridhi Estate CRM
+<h2 align="center">🚀 Featured Project</h2>
 
-A private, administrator-focused CRM developed for my family's real-estate business.
+<h3 align="center">Paridhi Estate CRM</h3>
 
-Built to replace scattered manual records with a centralised digital system for managing business information.
+<p align="center">
+  A private, administrator-focused CRM built for a real-estate business.
+  <br />
+  Developed to centralise property, customer and business records.
+</p>
+
+<p align="center">
+  <a href="https://paridhi-estate-crm.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Application-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+**Key Features**
+- Property management and detailed property records.
+- Buyer, seller and customer management.
+- Enquiry and follow-up records.
+- Property images and document management.
+- Business dashboard, search and filtering.
+- Administrator login and password recovery.
+
+**Built With**
+
+`Next.js` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL`
+
+<p align="center">
+  <i>Independently planned, developed, tested and deployed.</i>
+  <br />
+  <i>AI-assisted development.</i>
+</p>
+
+<p align="center">
+  <sub>Source repository is private.</sub>
+</p>
+
 
 **Key Features**
 - Property record management with detailed property information.
