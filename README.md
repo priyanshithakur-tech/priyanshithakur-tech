@@ -1,55 +1,37 @@
-
-<p align="center">
+ <p align="center">
   <img src="./profile-banner.png" alt="Priyanshi Thakur - GitHub Profile Banner" width="100%" />
 </p>
 
-# Hi, I'm Priyanshi 👋
+<h1 align="center">Hi, I'm Priyanshi 👋</h1>
 
-🎓 **B.Tech Computer Science and Engineering Student**
-
-I'm a CSE student interested in software development, problem-solving and building practical applications.
-
-I enjoy learning how technologies work and applying that knowledge to projects that solve real problems. I'm currently strengthening my programming fundamentals and exploring different areas of computer science.
-
-
-<h2 align="center">🚀 Featured Project</h2>
-
-<h3 align="center">Paridhi Estate CRM</h3>
+<h3 align="center">Computer Science & Engineering Student</h3>
 
 <p align="center">
-  A private, administrator-focused CRM built for a real-estate business.
-  <br />
-  Developed to centralise property, customer and business records.
+  Interested in software development, problem-solving and building practical applications.
 </p>
 
-<p align="center">
-  <a href="https://paridhi-estate-crm.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_Application-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+---
 
-**Key Features**
-- Property management and detailed property records.
-- Buyer, seller and customer management.
-- Enquiry and follow-up records.
-- Property images and document management.
-- Business dashboard, search and filtering.
-- Administrator login and password recovery.
+## 👩‍💻 About Me
 
-**Built With**
+I'm a Computer Science and Engineering student focused on strengthening my programming fundamentals and developing practical software development skills.
 
-`Next.js` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL`
+I enjoy understanding how things work, solving problems and applying what I learn through hands-on projects.
 
-<p align="center">
-  <i>Independently planned, developed, tested and deployed.</i>
-  <br />
-  <i>AI-assisted development.</i>
-</p>
+- 🎓 Pursuing B.Tech in Computer Science and Engineering.
+- 💻 Interested in software development and problem-solving.
+- 🛠️ Learning by building and experimenting with practical applications.
+- 🌱 Continuously exploring new technologies and areas of computer science.
 
-<p align="center">
-  <sub>Source repository is private.</sub>
-</p>
+---
 
+## 🚀 Featured Project
+
+### Paridhi Estate CRM
+
+A private, administrator-focused CRM developed for my family's real-estate business.
+
+The application replaces scattered manual records with a centralised digital system for managing property and customer information.
 
 **Key Features**
 - Property record management with detailed property information.
@@ -62,13 +44,19 @@ I enjoy learning how technologies work and applying that knowledge to projects t
 
 **Technology Stack**
 
-Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL · Lucide React
+`Next.js` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL` `Lucide React`
 
-**Deployment:** [View Paridhi Estate CRM](https://paridhi-estate-crm.vercel.app/)
+<p align="center">
+  <a href="https://paridhi-estate-crm.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Application-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
-The application is deployed and used in the family business. I independently led its planning, development, testing and deployment, using AI tools as development assistance.
+The application is deployed and currently used in the family business. I independently led its planning, development, testing and deployment, using AI tools as development assistance.
 
-*The source repository is currently private.*
+*The source repository is private.*
+
+---
 
 ## 💻 Technologies & Tools
 
@@ -85,20 +73,40 @@ The application is deployed and used in the family business. I independently led
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
 
+---
+
 ## 🌱 Currently Learning
 
 - Data Structures and Algorithms
-- Strengthening programming fundamentals
-- Software development and engineering practices
-- Exploring AI and Machine Learning
-
-## 🎯 My Goals
-
-- Build strong problem-solving skills.
-- Develop practical, maintainable software.
-- Work on meaningful real-world projects.
-- Continuously improve as a software engineer.
+- Programming fundamentals and problem-solving
+- Software development practices
+- Exploring Artificial Intelligence and Machine Learning
 
 ---
 
-*Learning consistently. Building practically. Improving continuously.*
+## 🎯 My Goals
+
+- Strengthen my computer science fundamentals.
+- Become a better programmer and problem-solver.
+- Build useful, maintainable real-world applications.
+- Explore different areas of technology through practical work.
+- Grow into a capable and industry-ready software engineer.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/priyanshi-thakur-3627b3377">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/priyanshithakur-tech">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learning consistently. Building practically. Improving continuously.</i>
+</p>
