@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="./profile-banner.png" alt="Priyanshi Thakur - GitHub Profile Banner" width="100%" />
+</p>
+
 # Hi, I'm Priyanshi 👋
 
 🎓 **B.Tech Computer Science and Engineering Student**
