@@ -1,79 +1,59 @@
-# Hey, I'm Priyanshi Thakur 👋
+# Hi, I'm Priyanshi 👋
 
-### Computer Science & Engineering Student | Aspiring Software Engineer
+🎓 **B.Tech Computer Science and Engineering Student**
 
-Welcome to my GitHub!
+I'm a CSE student interested in software development, problem-solving and building practical applications.
 
-I'm pursuing B.Tech in Computer Science and Engineering at **Jaypee University of Information Technology (JUIT), Solan**.
-
-I'm naturally curious about technology and enjoy understanding how things work, exploring new concepts and turning ideas into practical solutions.
-
-My journey in computer science is about building strong fundamentals, gaining hands-on experience and gradually developing the skills needed to become a capable software engineer.
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 Computer Science and Engineering undergraduate at JUIT, Solan.
-- 💡 Interested in software development and emerging technologies.
-- 💻 Have explored C++ programming and continue to strengthen my fundamentals.
-- 🚀 Enjoy developing practical applications and experimenting with technology.
-- 🧩 Interested in problem-solving and understanding the concepts behind software.
-
----
+I enjoy learning how technologies work and applying that knowledge to projects that solve real problems. I'm currently strengthening my programming fundamentals and exploring different areas of computer science.
 
 ## 🚀 Featured Project
 
-### 🏡 Paridhi Estate CRM
+### Paridhi Estate CRM
 
-**A Real Estate Management Application**
+A private, administrator-focused CRM developed for my family's real-estate business.
 
-A completed, functional application developed for Paridhi Estate to support its real-estate business operations.
+Built to replace scattered manual records with a centralised digital system for managing business information.
 
-The project focuses on bringing property-related management activities into a structured digital platform, with an emphasis on practical usability and business requirements.
+**Key Features**
+- Property record management with detailed property information.
+- Buyer, seller and customer records.
+- Enquiry and follow-up management.
+- Property image and document management.
+- Dashboard with business summaries.
+- Search and filtering.
+- Administrator login and password recovery.
 
-🔗 **[Explore the Live Application](https://paridhi-estate-crm.vercel.app/)**
+**Technology Stack**
 
----
+Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL · Lucide React
 
-## 🛠️ Technical Interests
+**Deployment:** [View Paridhi Estate CRM](https://paridhi-estate-crm.vercel.app/)
 
-- Programming and Problem Solving
-- Software Development
-- Full-Stack Web Development
-- Database Management Systems
-- Artificial Intelligence and Machine Learning
+The application is deployed and used in the family business. I independently led its planning, development, testing and deployment, using AI tools as development assistance.
 
----
+*The source repository is currently private.*
 
-## 📚 Currently Learning
+## 💻 Technologies I'm Working With
 
-- C++ programming
+- **Programming:** C, C++
+- **Web Development:** Next.js, TypeScript, Tailwind CSS
+- **Database & Backend:** Supabase, PostgreSQL
+- **Tools:** Git, GitHub, VS Code
+
+## 🌱 Currently Learning
+
 - Data Structures and Algorithms
-- Git and GitHub
-- Computer Science Fundamentals
-
----
+- Strengthening programming fundamentals
+- Software development and engineering practices
+- Exploring AI and Machine Learning
 
 ## 🎯 My Goals
 
-- Build strong programming and problem-solving foundations.
-- Develop practical and meaningful software projects.
-- Explore different areas of computer science.
-- Improve my software development skills through implementation.
-- Work towards becoming an industry-ready software engineer.
+- Build strong problem-solving skills.
+- Develop practical, maintainable software.
+- Work on meaningful real-world projects.
+- Continuously improve as a software engineer.
 
 ---
 
-## 💭 My Philosophy
-
-> Curiosity starts the journey. Consistent effort turns learning into capability.
-
-**Explore → Learn → Experiment → Build → Improve**
-
----
-
-### Thanks for visiting my profile! ✨
-
-This GitHub is a reflection of my learning, development and the projects I build along the way.
-
+*Learning consistently. Building practically. Improving continuously.*
